@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I am a software engineer at PTC ServiceMax, and am passionate about building awesome software and systems!
+I am a software engineer at PTC ServiceMax, and am passionate about building awesome products, software, and systems!
 
 <!--
 **asheq-svmx/asheq-svmx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
